@@ -20,10 +20,9 @@
 	"devBadgeId": null,
 	"approval": "prod",
 	"kernel": "node_modules/@typetorch/kernel",
-	"signingPublicKeys": [
-		"9xUpw/8GdJHzOBm+kbtuNnVvQMkx/cJFh5xbk29J9C4="
-	],
+	"signingPublicKeys": ["9xUpw/8GdJHzOBm+kbtuNnVvQMkx/cJFh5xbk29J9C4=","D5y31nq1cxV5S3d9rzCn4lxC8qO1mrODj37KRkg6seA="],
 	"keyAssetId": 97132316474995,
-	"fallbackPublicKey": "6B0QUc8EORQjtKLj3bhYIHfhMB3wLIqV9H9u9b9+EOA=",
-	"backend": {"url":"https://typetorch.phasenull.dev"}
+	"fallbackPublicKey": "7RkpVMmSX/DjLSc1lkvuqj+GaaLTgCad5zeumVDvBaE=",
+	"backend": {"url":"https://typetorch.phasenull.dev"},
+	"revokedKeys": ["6B0QUc8EORQjtKLj3bhYIHfhMB3wLIqV9H9u9b9+EOA="]
 }
