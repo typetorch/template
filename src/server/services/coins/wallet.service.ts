@@ -1,5 +1,5 @@
 import { Module, Service, setNetworkLimits, type OnInit, type OnPlayerAdded } from "@typetorch/framework";
-import { $assert } from "rbxts-transform-debug";
+import { $assert } from "@typetorch/transformer/macros";
 import type { CoinReason } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import { AnalyticsService } from "../analytics/analytics.service";

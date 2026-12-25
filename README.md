@@ -170,20 +170,16 @@ bun run typetorch build   # the CLI (@typetorch/cli): the payload exactly as a d
   (CLI 0.17+). `rokit.toml` doesn't list it yet, so without it each of them warns
   `darklua not found: this payload isn't minified`.
 - **goblox** (optional, `bun add -d goblox`): `typetorch build` (CLI 0.16+) compiles with it instead of rbxtsc. Change
-  the `build` script's `rbxtsc` to `goblox` too, or each build warns and runs goblox directly. goblox doesn't run the
-  `rbxts-transform-debug` plugin, so move the macros to `@typetorch/transformer/macros` first (below).
+  the `build` script's `rbxtsc` to `goblox` too, or each build warns and runs goblox directly. The macros come from
+  `@typetorch/transformer/macros`, which goblox runs.
 - `bun scripts/build-info.ts --channel prod --dirty` writes `src/shared/build.ts` by hand (the CLI writes the same
   file). With `TYPETORCH_SKIP_BUILD_INFO=1`, `bun run build` keeps a `build.ts` the CLI already wrote.
 - Use the debug macros `$print` / `$warn` / `$assert`, never `print` / `warn` / `assert`: they carry
   `[src/file.ts:line]` in dev builds; prod builds drop `$print` / `$warn` and keep `$assert` without the position.
-  This template still imports them from `rbxts-transform-debug` and runs two compiler plugins, in this order:
-  `rbxts-transform-debug`, then `@typetorch/transformer` (the type guards `createNetwork` checks every message with,
-  the constructor dependency ids of `@Service` / `@Controller`, and your own `Modding` macros). No Flamework:
-  `Modding`, `Reflect` and `t` come from `@typetorch/framework`, and only that package is mapped into the payload.
-- **`@typetorch/transformer` 0.3+** has the same macros in `@typetorch/transformer/macros`, so one plugin is enough. To
-  move: remove the `rbxts-transform-debug` plugin from `tsconfig.json`, change the imports in `src/` and the import line
-  in `scripts/build-info.ts` to `@typetorch/transformer/macros`, then `bun remove rbxts-transform-debug`. The CLI
-  (0.12.2+) picks the import for the `build.ts` it writes by itself.
+  They come from `@typetorch/transformer/macros`, and `@typetorch/transformer` is the one compiler plugin (the debug
+  macros, the type guards `createNetwork` checks every message with, the constructor dependency ids of `@Service` /
+  `@Controller`, and your own `Modding` macros). No Flamework: `Modding`, `Reflect` and `t` come from
+  `@typetorch/framework`, and only that package is mapped into the payload.
 - With a framework checkout next to the game, `bun run payload` then
   `lune run ../framework/scripts/test-generations.luau build/payload.rbxm` boots two
   generations of the payload under Lune and checks that each gets a fresh registry, that every service and controller

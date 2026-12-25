@@ -1,6 +1,6 @@
 import { CollectionService, Workspace } from "@rbxts/services";
 import { Module, Service, setNetworkLimits, type OnStart, type OnTick } from "@typetorch/framework";
-import { $print, $warn } from "rbxts-transform-debug";
+import { $print, $warn } from "@typetorch/transformer/macros";
 import { COIN_REASONS, EVENTS } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import type { Phase } from "../../../shared/rush/types";

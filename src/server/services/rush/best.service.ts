@@ -1,6 +1,6 @@
 import { DataStoreService, Players } from "@rbxts/services";
 import { Module, observePlayers, Service, TypeTorch, type OnInit, type OnStart, type OnStop } from "@typetorch/framework";
-import { $print, $warn } from "rbxts-transform-debug";
+import { $print, $warn } from "@typetorch/transformer/macros";
 import { SAVE_PERSONAL_BEST } from "../../../shared/rush/config";
 
 /** Plain data in persist: survives hot-swaps, so a deploy never re-reads or loses a best. */

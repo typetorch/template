@@ -8,7 +8,7 @@ import {
 	type OnTick,
 	type ProperReturns,
 } from "@typetorch/framework";
-import { $print, $warn } from "rbxts-transform-debug";
+import { $print, $warn } from "@typetorch/transformer/macros";
 import { EVENTS } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import {

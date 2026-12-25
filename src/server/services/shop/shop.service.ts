@@ -1,7 +1,7 @@
 import { DataStoreService, MarketplaceService, Players } from "@rbxts/services";
 import type { Trove } from "@rbxts/trove";
 import { Module, observePlayers, Service, setNetworkLimits, TypeTorch, type OnInit, type OnStart, type ProperReturns } from "@typetorch/framework";
-import { $warn } from "rbxts-transform-debug";
+import { $warn } from "@typetorch/transformer/macros";
 import { COIN_REASONS, EVENTS } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import {
