@@ -2,7 +2,7 @@ import { listen } from "@rbxts/charm";
 import { TweenService } from "@rbxts/services";
 import type { Trove } from "@rbxts/trove";
 import { bump, Controller, Module, popIn, popOut, type OnStart } from "@typetorch/framework";
-import { $warn } from "rbxts-transform-debug";
+import { $warn } from "@typetorch/transformer/macros";
 import { EVENTS, SCREENS } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import { PALETTE } from "../../../shared/rush/palette";

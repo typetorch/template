@@ -1,5 +1,5 @@
 import { Module, Service, type OnInit } from "@typetorch/framework";
-import { $print } from "rbxts-transform-debug";
+import { $print } from "@typetorch/transformer/macros";
 import { PAD_RADIUS } from "../../../shared/rush/config";
 import { buildArena, computeLayout, ensureZones, type ArenaLayout } from "./arena-builder";
 import { handoffModel } from "./handoff";

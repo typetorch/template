@@ -1,7 +1,7 @@
 import { atom } from "@rbxts/charm";
 import { Workspace } from "@rbxts/services";
 import { Controller, Module, type OnInit, type OnStart } from "@typetorch/framework";
-import { $print, $warn } from "rbxts-transform-debug";
+import { $print, $warn } from "@typetorch/transformer/macros";
 import { network } from "../../../shared/net";
 import { COMBO_WINDOW } from "../../../shared/rush/config";
 import {

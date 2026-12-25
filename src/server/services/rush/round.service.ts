@@ -9,7 +9,7 @@ import {
 	type OnStart,
 	type OnTick,
 } from "@typetorch/framework";
-import { $print, $warn } from "rbxts-transform-debug";
+import { $print, $warn } from "@typetorch/transformer/macros";
 import { COIN_REASONS, COMBO_LOST_MIN, EVENTS } from "../../../shared/analytics/catalog";
 import { network } from "../../../shared/net";
 import { COMBO_WINDOW, GOLDEN_COINS, HIT_COOLDOWN, PAD_HOLD_SECONDS, POINTS_PER_COIN } from "../../../shared/rush/config";

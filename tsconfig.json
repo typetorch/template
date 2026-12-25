@@ -22,15 +22,9 @@
 		"outDir": "out",
 		"incremental": true,
 		"tsBuildInfoFile": "out/tsconfig.tsbuildinfo",
-		// Order matters: debug macros first, then @typetorch/transformer (guards for createNetwork, DI ids for
-		// @Service/@Controller, user macros written with Modding).
-		"plugins": [
-			{
-				"transform": "rbxts-transform-debug",
-				"environmentRequires": {}
-			},
-			{ "transform": "@typetorch/transformer" }
-		]
+		// @typetorch/transformer: guards for createNetwork, DI ids for @Service/@Controller, user macros written
+		// with Modding, and the $print/$warn/$git macros (import them from "@typetorch/transformer/macros").
+		"plugins": [{ "transform": "@typetorch/transformer" }]
 	},
 	"include": ["./src/**/*.ts"]
 }

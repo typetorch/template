@@ -1,5 +1,5 @@
 import { bump, Controller, Module, type OnStart } from "@typetorch/framework";
-import { $warn } from "rbxts-transform-debug";
+import { $warn } from "@typetorch/transformer/macros";
 import { network } from "../../../shared/net";
 import { PALETTE } from "../../../shared/rush/palette";
 import { formatNumber } from "../../../shared/rush/rules";

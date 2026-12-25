@@ -23,8 +23,7 @@ must-haves.
    from `@typetorch/framework`. Game code lives in modules under `services/` and `controllers/`, never in a `Script`
    or `LocalScript` of its own.
 3. **Logs use the debug macros with an area tag:** `$print("[Shop] bought", item)`, `$warn("[Round] ...")` from
-   `@typetorch/transformer/macros` (this template's older code imports them from `rbxts-transform-debug`; transformer
-   0.3+ takes both). The macros add the `[src/file.ts:line]` prefix; the `[Area]` tag is yours to write, in every new
+   `@typetorch/transformer/macros`. The macros add the `[src/file.ts:line]` prefix; the `[Area]` tag is yours to write, in every new
    line. Not bare `print` / `warn`.
 4. **The DEV button** (the framework's dev menu) shows for the experience owner and the game's devs.
 
